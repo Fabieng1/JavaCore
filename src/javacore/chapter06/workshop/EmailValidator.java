@@ -5,7 +5,7 @@ import java.util.Scanner;
 public class EmailValidator {
 
     public static void main(String[] args) {
-
+//4424
         /*Présence d'un @
          * d'un avant et d'un après l'@
          * rien qui ne commence ou se termine à une ponctuation*/
