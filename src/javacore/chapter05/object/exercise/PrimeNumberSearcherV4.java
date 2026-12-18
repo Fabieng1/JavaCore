@@ -8,7 +8,6 @@ public class PrimeNumberSearcherV4 {
     public static void main(String[] args) {
 
         int endNumber = 10000;
-        int multiplicateur = 0;
 
         List<Integer> multiplicator = new ArrayList<>();
 
@@ -22,7 +21,7 @@ public class PrimeNumberSearcherV4 {
             //Je cherche en dessous les multiplicateur du nombre du dessus
             for (int multiplicatorNumber = 2; multiplicatorNumber < multiplicator.size(); multiplicatorNumber++) {
 
-                multiplicateur = potentialFirst * multiplicatorNumber;
+                int multiplicateur = potentialFirst * multiplicatorNumber;
 
                 for (int y = 0; y < multiplicator.size(); y++) {
 

@@ -12,6 +12,7 @@ public class CoinChangerV1 {
 
         // Total à payer
         int totalBill = 100;
+                
         //Ce qu'à donner le client
         int amountPaid = 252;
         // Ce qu'il doit être rendu pour pas. Rendre seulement si le résultat est négatif
